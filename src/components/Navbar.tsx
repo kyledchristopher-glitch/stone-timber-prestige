@@ -22,10 +22,14 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
         <a href="#" className="flex flex-col">
-          <span className="font-serif text-xl md:text-2xl font-semibold tracking-tight text-foreground">
+          <span className={`font-serif text-xl md:text-2xl font-semibold tracking-tight transition-colors duration-300 ${
+            scrolled ? "text-foreground" : "text-white"
+          }`}>
             Stone & Timber
           </span>
-          <span className="label-uppercase text-muted-foreground text-[10px] tracking-[0.3em]">
+          <span className={`label-uppercase text-[10px] tracking-[0.3em] transition-colors duration-300 ${
+            scrolled ? "text-muted-foreground" : "text-white/80"
+          }`}>
             Homes
           </span>
         </a>
@@ -35,7 +39,9 @@ const Navbar = () => {
             <a
               key={link}
               href={`#${link.toLowerCase()}`}
-              className="label-uppercase text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className={`label-uppercase transition-colors duration-300 ${
+                scrolled ? "text-muted-foreground hover:text-foreground" : "text-white/90 hover:text-white"
+              }`}
             >
               {link}
             </a>
@@ -49,14 +55,14 @@ const Navbar = () => {
         </div>
 
         <button
-          className="md:hidden text-foreground"
+          className={`md:hidden transition-colors duration-300 ${scrolled ? "text-foreground" : "text-white"}`}
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
         >
           <div className="flex flex-col gap-1.5">
-            <span className={`w-6 h-px bg-foreground transition-all duration-300 ${mobileOpen ? "rotate-45 translate-y-[4px]" : ""}`} />
-            <span className={`w-6 h-px bg-foreground transition-all duration-300 ${mobileOpen ? "opacity-0" : ""}`} />
-            <span className={`w-6 h-px bg-foreground transition-all duration-300 ${mobileOpen ? "-rotate-45 -translate-y-[4px]" : ""}`} />
+            <span className={`w-6 h-px transition-all duration-300 ${scrolled ? "bg-foreground" : "bg-white"} ${mobileOpen ? "rotate-45 translate-y-[4px]" : ""}`} />
+            <span className={`w-6 h-px transition-all duration-300 ${scrolled ? "bg-foreground" : "bg-white"} ${mobileOpen ? "opacity-0" : ""}`} />
+            <span className={`w-6 h-px transition-all duration-300 ${scrolled ? "bg-foreground" : "bg-white"} ${mobileOpen ? "-rotate-45 -translate-y-[4px]" : ""}`} />
           </div>
         </button>
       </div>
