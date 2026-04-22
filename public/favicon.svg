@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Stone & Timber Homes">
+  <rect width="64" height="64" rx="10" fill="#151513"/>
+  <path d="M12 42 32 15l20 27h-7.5L32 25.2 19.5 42H12Z" fill="#c6a66c"/>
+  <path d="M21 43h22v6H21z" fill="#e7ddca"/>
+  <path d="M29 35h6v14h-6z" fill="#6f4e32"/>
+</svg>
